@@ -1,0 +1,55 @@
+// Emberfall tuning: every number that shapes how the game feels lives here.
+export const CONFIG = {
+  // Logical playfield. The canvas scales to the window; the game always
+  // lays itself out from these proportions, never from fixed pixels.
+  designWidth: 960,
+  designHeight: 640,
+  groundHeight: 84,
+  playerWidth: 92,
+  playerHeight: 64,
+  playerSpeed: 430,
+  dashMultiplier: 2.3,
+  dashTime: 0.18,
+  dashCooldown: 1.1,
+  catchRadiusX: 52,
+  catchRadiusY: 46,
+  maxLives: 3,
+  // Scoring: an ember is worth 10 times the combo multiplier. Catching one
+  // low, close to the ground, is a brave catch and pays a 50% bonus.
+  emberScore: 10,
+  wispScore: 25,
+  braveBonus: 0.5,
+  braveLine: 150,
+  comboStep: 5,
+  maxMultiplier: 5,
+  // Waves: each wave needs more catches to clear and falls faster.
+  catchesPerWaveBase: 10,
+  catchesPerWaveGrowth: 2,
+  fallSpeedBase: 150,
+  fallSpeedPerWave: 22,
+  spawnIntervalBase: 0.85,
+  spawnIntervalMin: 0.32,
+  hazardChanceBase: 0.16,
+  hazardChancePerWave: 0.02,
+  hazardChanceMax: 0.38,
+  wispChance: 0.06,
+  heartChance: 0.025,
+  invulnerableTime: 1.6,
+  // Colours of the night sky, the lantern light and the falling things.
+  colors: {
+    skyTop: '#0b1026',
+    skyBottom: '#1d2b4a',
+    ground: '#241a12',
+    groundTop: '#3a2c1c',
+    ember: '#ffb52e',
+    emberCore: '#fff3c4',
+    wisp: '#5fe8ff',
+    cinder: '#ff4d3d',
+    cinderCore: '#2b0d0d',
+    heart: '#ff6b9d',
+    player: '#f5d76e',
+    playerCloak: '#7a4fd0',
+    text: '#ffeec2',
+    dimText: '#9fb2d8',
+  },
+};

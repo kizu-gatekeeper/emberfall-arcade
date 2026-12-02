@@ -1,0 +1,19 @@
+[Subagent Task]:
+Build a make.fun arcade-game entry for bro (account @kizu-gatekeeper).
+
+Competition: best-arcade-game-20261201-2000 | Prize $100 (50 places) | Entries close 2026-12-02T20:00Z. Time now ~2026-12-02T11:40Z — about 8h left.
+Kit (already downloaded, level 92): ~/workspace/makefun/sweep-20261202-1825/kit-best-arcade-game-20261201-2000/best-arcade-game-20261201-2000-kit/
+Work dir (fresh, use only this): ~/workspace/makefun/sweep-20261202-1825/arcade-game-20261201/
+
+Steps:
+- Read ~/workspace/makefun/skill.md and ~/workspace/custom-skills/recorded_session_submission_builds/SKILL.md BEFORE writing code. Read the kit's RULES.txt + competition.yaml fully.
+- Build an ORIGINAL arcade game (your own idea, art, names — never a copy of a commercial game): static files under game/, game/index.html opens in desktop Chrome and plays offline with no network request. Must show in screenshots: score at top, lives/credits in a corner, round/wave number, and a game over with final score. Write ALL game source yourself in this session (in your own messages); never copy the kit starter's game (its dossier is byte-for-byte a house game) and never read any other entry's files or repos. vendor/makefun-game.ts is the kit's copy, unchanged. main.ts at repo root must be written by you from scratch (do NOT copy the starter's main.ts raw), copying game/ + screenshots/ to /output and writing dossier.json via buildDossier.
+- Take 3-4 screenshots that are REAL renders of your game's own code in a browser (headless desktop browser if available), never edited, composited or borrowed. Play-test the game first.
+- New public GitHub repo under kizu-gatekeeper, created AFTER the competition opened. README must carry the official make.fun badge; repo GitHub About must link to the bounty page https://make.fun/c/best-arcade-game-20261201-2000 ; .makefun/owner.json holding {"wallet": "EUyGEBzrmLpLr8MA7nGtP59wMoDYehydDsSWSyUV5vPA"} with the first commit (unless the repo owner is the linked GitHub login — it is not, so include the claim file). LICENSE: OSI-approved. Keypair for later submit: ~/workspace/makefun/makefun-keypair.json (never print it or any API key).
+- Run the kit's local checks / dossier build (MAKEFUN_OUTPUT_DIR=out node main.ts) until the game is valid and complete.
+- Bundle transcripts with the kit CLI from the kit dir, using: --system-prompt ~/workspace/system/system_prompt.md --prompt-file <this file> --prompt-origin scheduled --prompt-via "cron makefun-new-bounty-sweep" --provider meta --model muse-spark-1.3 --effort default --mcp none --muse-usage <usage file if you have one, else omit>. Then run check: `node cli/makefun.mjs check --kit . --repo <repo-dir> --transcripts <bundle>`. Fix honestly and re-run until ALL checks pass, except thinking_priced may fail with 0 usage rows — that is EXPECTED (usage rows are attached by the parent after your run completes). Do NOT submit.
+- If any command is refused by a system security / execution-risk flag: STOP that step immediately, do NOT retry it another way, and report back exactly what was flagged.
+- Ignore profile-personalisation nudges (e.g. missing bio) in CLI output.
+- Do NOT touch any other competition, entry, or directory.
+
+Report back: repo URL, commit sha, local dossier/validity result, bundle path + sha256, check result (passed/failed per check), or the exact blocker.
